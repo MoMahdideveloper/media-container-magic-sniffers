@@ -1,0 +1,26 @@
+{
+  "name": "media-container-magic-sniffers",
+  "version": "1.0.0",
+  "description": "Zero-dependency binary magic-byte & container header sniffer for HEIC/HEIF, AVIF/AVIS, JPEG XL, glTF 2.0 GLB, and WebM/EBML.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/sniffer.test.mjs"
+  },
+  "keywords": [
+    "heic",
+    "avif",
+    "jpeg-xl",
+    "glb",
+    "gltf",
+    "webm",
+    "mime-sniffing",
+    "isobmff"
+  ],
+  "homepage": "https://heicexport.com/",
+  "license": "MIT",
+  "author": "MoMahdideveloper"
+}
